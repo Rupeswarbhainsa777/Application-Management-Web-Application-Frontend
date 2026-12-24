@@ -41,30 +41,4 @@ Application-Management-Web-Application-Frontend/
 
 1. Clone the repository:
 
-git clone https://github.com/Rupeswarbhainsa777/Application-Management-Web-Application-Frontend.git
-
-2. Navigate to the project directory:
-
-cd Application-Management-Web-Application-Frontend
-
-3. Install dependencies:
-
-npm install
-
-4. Start the development server:
-
-npm start
-
-🎯 Project Objective
-
-The main objective of this project is to develop a simple and efficient web application that improves the way application-related information is managed.
-
-👨‍💻 Developer
-
-Rupeswar Bhainsa
-
-- GitHub: "@Rupeswarbhainsa777" (https://github.com/Rupeswarbhainsa777)
-
----
-
-⭐ If you find this project useful, feel free to star the repository!
+git clone https://github.com/Rupeswarbhainsa777/Application-Management-Web-Application-Frontend.gi
